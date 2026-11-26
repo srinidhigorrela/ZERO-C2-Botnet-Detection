@@ -1,0 +1,6 @@
+LIME Traffic Condition Comparison
+Port 80 records: 514
+Non-Port-80 records: 76
+Samples per group: 30
+Common top-10 features: 9
+Jaccard similarity: 0.8182

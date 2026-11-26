@@ -1,0 +1,5 @@
+Top_K,Common_Features,Jaccard_Similarity,Similarity_Percentage,Common_Feature_Names
+5,1,0.1111,11.11,num__SrcBytes
+10,3,0.1765,17.65,"cat__State_SRPA_FSPA, num__SrcBytes, num__TotPkts"
+15,5,0.2,20.0,"cat__State_FSA_FSA, cat__State_SRPA_FSPA, num__SrcBytes, num__TotBytes, num__TotPkts"
+20,6,0.1765,17.65,"cat__State_FSA_FSA, cat__State_FSPA_FSA, cat__State_SRPA_FSPA, num__SrcBytes, num__TotBytes, num__TotPkts"

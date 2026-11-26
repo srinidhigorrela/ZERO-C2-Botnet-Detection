@@ -1,0 +1,8 @@
+MULTI-SEED EXPLANATION CONSISTENCY EXPERIMENT
+Random seeds: [42, 10, 20, 30, 40]
+Groups per seed: 5
+Samples per group: 30
+Top features compared: 10
+Correctly predicted C&C records: 590
+Overall SHAP mean Jaccard: 0.8497
+Overall LIME mean Jaccard: 1.0000

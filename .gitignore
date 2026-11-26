@@ -1,0 +1,48 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.claude/
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.secret
+*.pem
+*.key
+*.token
+credentials.json
+
+# Local Backup & Archival Files
+app_backup*.py
+*.bak
+*.swp
+*.tmp
+all_results.zip
+results_all_review.txt
+
+# OS-Specific Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+data/*.binetflow
+data/botnet.tar.gz

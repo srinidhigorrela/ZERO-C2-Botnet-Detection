@@ -1,0 +1,5 @@
+SHAP Traffic Condition Comparison
+Port 80 records: 514
+Non-Port-80 records: 76
+Common top-10 features: 8
+Jaccard similarity: 0.6667

@@ -1,0 +1,67 @@
+Feature,Mean_Absolute_SHAP
+cat__Dport_6667,3.4999957
+cat__Dport_888,1.3417425
+cat__State_FSRPA_SPA,1.2708919
+num__SrcBytes,1.1237898
+cat__State_SRPA_FSPA,0.89353746
+cat__Dport_443,0.87825775
+cat__Dport_infrequent_sklearn,0.80617094
+cat__Dport_6881,0.64127564
+num__Dur,0.635826
+num__TotPkts,0.49321815
+cat__Dport_13363,0.47032464
+cat__State_FSA_FSA,0.4404267
+num__TotBytes,0.39628044
+cat__State_FSPA_FSA,0.33433086
+cat__State_SRPA_SPA,0.28075707
+cat__State_FSPA_FSRPA,0.2368355
+cat__Proto_udp,0.20970769
+cat__State_SRA_SA,0.17372341
+cat__State_infrequent_sklearn,0.15789582
+cat__State_SPA_FSPA,0.114099495
+cat__Proto_tcp,0.098113224
+cat__State_SRPA_FSRPA,0.090380475
+cat__Dir_   ->,0.070938796
+cat__State_SPA_SRPA,0.06387973
+cat__State_FSPA_FSPA,0.05303616
+cat__Dport_80,0.04505018
+cat__State_FSRPA_FSPA,0.035705246
+cat__Dir_  _->,0.0048369328
+cat__State_SPA_SPA,0.002189173
+num__sTos,0.0
+cat__Sport_0x0303,0.0
+num__dTos,0.0
+cat__Sport_13363,0.0
+cat__Sport_12114,0.0
+cat__Dport_53,0.0
+cat__Dport_5222,0.0
+cat__Dport_50012,0.0
+cat__Dport_27031,0.0
+cat__Dport_1935,0.0
+cat__Dir_infrequent_sklearn,0.0
+cat__Dport_12114,0.0
+cat__Dport_123,0.0
+cat__Dir_  _-,0.0
+cat__Dir_   ?>,0.0
+cat__Dir_  _?>,0.0
+cat__Sport_53,0.0
+cat__Sport_7103,0.0
+cat__Sport_7525,0.0
+cat__Sport_80,0.0
+cat__Sport_infrequent_sklearn,0.0
+cat__Proto_infrequent_sklearn,0.0
+cat__Proto_icmp,0.0
+cat__State_SA_,0.0
+cat__State_PA_PA,0.0
+cat__State_CON,0.0
+cat__Dport_993,0.0
+cat__State_INT,0.0
+cat__State_FSA_SRA,0.0
+cat__State_SRA_FSPA,0.0
+cat__State_SPA_SRA,0.0
+cat__State_SA_SRA,0.0
+cat__State_SPA_FSRPA,0.0
+cat__State_S_,0.0
+cat__State_S_RA,0.0
+cat__State_S_SA,0.0
+cat__State_URP,0.0

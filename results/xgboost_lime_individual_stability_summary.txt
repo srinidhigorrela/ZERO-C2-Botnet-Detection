@@ -1,0 +1,8 @@
+XGBOOST INDIVIDUAL LIME STABILITY
+Records: 30
+Seeds: [42, 10, 20, 30, 40]
+Top K: 10
+LIME samples: 500
+Comparisons: 300
+Mean Jaccard: 0.5267 (52.67%)
+Standard Deviation: 0.1100

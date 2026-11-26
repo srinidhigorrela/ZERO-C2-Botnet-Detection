@@ -1,0 +1,6 @@
+SHAP C&C Explanation Consistency Experiment
+Correctly predicted C&C records: 590
+Number of groups: 5
+Samples per group: 30
+Top features compared: 10
+Mean pairwise Jaccard similarity: 0.8909
